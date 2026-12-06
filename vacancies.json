@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T13:29:31.302Z",
+  "updatedAt": "2026-12-06T22:49:41.053Z",
   "source": "trudvsem.ru",
   "vacancies": [
     {
@@ -1645,23 +1645,6 @@
       "url": "https://trudvsem.ru/vacancy/card/1027700404797/6efa7184-dc2a-11f1-9f31-fded8741cd53"
     },
     {
-      "id": "f5f0c224-dc1b-11f1-86de-0f73c66bc5cd",
-      "city": "Санкт-Петербург",
-      "title": "Менеджер по продажам недвижимости (стажер)",
-      "emp": "JOBCART.RU",
-      "salary": "135 000 — 430 000 руб./мес.",
-      "loc": "г Санкт-Петербург, Московский проспект",
-      "tags": [
-        "Студентам"
-      ],
-      "part": false,
-      "perm": true,
-      "remote": false,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1027700404797/f5f0c224-dc1b-11f1-86de-0f73c66bc5cd"
-    },
-    {
       "id": "9f7f1074-dc13-11f1-b2b7-e94c6907c914",
       "city": "Санкт-Петербург",
       "title": "Менеджер по продажам недвижимости (стажер)",
@@ -1728,6 +1711,23 @@
       "noexp": true,
       "students": true,
       "url": "https://trudvsem.ru/vacancy/card/1027700404797/9815a340-dc08-11f1-86de-0f73c66bc5cd"
+    },
+    {
+      "id": "f5f0c224-dc1b-11f1-86de-0f73c66bc5cd",
+      "city": "Санкт-Петербург",
+      "title": "Менеджер по продажам недвижимости (стажер)",
+      "emp": "JOBCART.RU",
+      "salary": "135 000 — 430 000 руб./мес.",
+      "loc": "г Санкт-Петербург, Московский проспект",
+      "tags": [
+        "Студентам"
+      ],
+      "part": false,
+      "perm": true,
+      "remote": false,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/1027700404797/f5f0c224-dc1b-11f1-86de-0f73c66bc5cd"
     },
     {
       "id": "a739e558-1d29-11f1-a76c-09c020138380",
