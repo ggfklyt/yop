@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T23:49:50.783Z",
+  "updatedAt": "2026-12-21T05:58:56.519Z",
   "source": "trudvsem.ru",
   "vacancies": [
     {
@@ -1005,514 +1005,6 @@
       "url": "https://trudvsem.ru/vacancy/card/1027700404797/35120ad5-d03e-11f0-a918-eb4b7bffacc7"
     },
     {
-      "id": "fc32cbf4-ea40-11f1-a8db-610075b84681",
-      "city": "Санкт-Петербург",
-      "title": "Специалист по таможенному оформлению / Декларант (удаленно, сдельная оплата)",
-      "emp": "ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ \"БЭСТ ДИАЛС\"",
-      "salary": "от 0",
-      "loc": "Удаленно",
-      "tags": [],
-      "part": false,
-      "perm": true,
-      "remote": true,
-      "noexp": false,
-      "students": false,
-      "url": "https://trudvsem.ru/vacancy/card/5147746474134/fc32cbf4-ea40-11f1-a8db-610075b84681"
-    },
-    {
-      "id": "12b57150-d909-11f1-a5aa-ad4e23dcbee6",
-      "city": "Санкт-Петербург",
-      "title": "уборщик служебных помещений",
-      "emp": "АКАДЕМИЯ РУССКОГО БАЛЕТА ИМЕНИ А.Я. ВАГАНОВОЙ",
-      "salary": "45 000 руб./мес.",
-      "loc": "Удаленно",
-      "tags": [
-        "Студентам"
-      ],
-      "part": false,
-      "perm": true,
-      "remote": true,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1027809234067/12b57150-d909-11f1-a5aa-ad4e23dcbee6"
-    },
-    {
-      "id": "75704af8-9fb0-11f1-ae19-97b17645c340",
-      "city": "Санкт-Петербург",
-      "title": "Мойщик-уборщик подвижного состава  АВТОБАЗА",
-      "emp": "СПБ ГУП \"ГОРЭЛЕКТРОТРАНС\"",
-      "salary": "42 600 — 45 000 руб./мес.",
-      "loc": "Удаленно",
-      "tags": [
-        "Студентам"
-      ],
-      "part": true,
-      "perm": false,
-      "remote": true,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1027809259730/75704af8-9fb0-11f1-ae19-97b17645c340"
-    },
-    {
-      "id": "65d0b928-9251-11f1-9d62-2f50b9e6b1e0",
-      "city": "Санкт-Петербург",
-      "title": "Мойщик-уборщик подвижного состава 3 р. ТМ №7",
-      "emp": "СПБ ГУП \"ГОРЭЛЕКТРОТРАНС\"",
-      "salary": "57 000 руб./мес.",
-      "loc": "Удаленно",
-      "tags": [
-        "Студентам"
-      ],
-      "part": true,
-      "perm": false,
-      "remote": true,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1027809259730/65d0b928-9251-11f1-9d62-2f50b9e6b1e0"
-    },
-    {
-      "id": "0e199766-c226-11f1-aa68-7523fb122f6d",
-      "city": "Санкт-Петербург",
-      "title": "Мойщик-уборщик подвижного состава Троллейбусный парк №2",
-      "emp": "СПБ ГУП \"ГОРЭЛЕКТРОТРАНС\"",
-      "salary": "70 000 руб./мес.",
-      "loc": "Удаленно",
-      "tags": [
-        "Студентам"
-      ],
-      "part": true,
-      "perm": false,
-      "remote": true,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1027809259730/0e199766-c226-11f1-aa68-7523fb122f6d"
-    },
-    {
-      "id": "196b53b8-924c-11f1-b277-2737f6f4cf0b",
-      "city": "Санкт-Петербург",
-      "title": "Мойщик-уборщик подвижного состава ТМ №5",
-      "emp": "СПБ ГУП \"ГОРЭЛЕКТРОТРАНС\"",
-      "salary": "57 000 руб./мес.",
-      "loc": "Удаленно",
-      "tags": [
-        "Студентам"
-      ],
-      "part": false,
-      "perm": true,
-      "remote": true,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1027809259730/196b53b8-924c-11f1-b277-2737f6f4cf0b"
-    },
-    {
-      "id": "7fcb89e0-e35b-11f0-9979-c1b4d62e7e9b",
-      "city": "Санкт-Петербург",
-      "title": "Уборщик территорий",
-      "emp": "ГБДОУ ДЕТСКИЙ САД № 6 КОЛПИНСКОГО РАЙОНА САНКТ-ПЕТЕРБУРГА",
-      "salary": "31 250 — 40 000 руб./мес.",
-      "loc": "Удаленно",
-      "tags": [
-        "Студентам"
-      ],
-      "part": false,
-      "perm": true,
-      "remote": true,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1027808758185/7fcb89e0-e35b-11f0-9979-c1b4d62e7e9b"
-    },
-    {
-      "id": "5b12d000-0d8f-11f1-ae78-117abf1c97c6",
-      "city": "Санкт-Петербург",
-      "title": "Пескоструйщик (ТЧ2-33)",
-      "emp": "ГУП \"ПЕТЕРБУРГСКИЙ МЕТРОПОЛИТЕН\"",
-      "salary": "55 175 руб./мес.",
-      "loc": "Удаленно",
-      "tags": [
-        "Студентам"
-      ],
-      "part": false,
-      "perm": true,
-      "remote": true,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1027810223407/5b12d000-0d8f-11f1-ae78-117abf1c97c6"
-    },
-    {
-      "id": "c7833b88-e255-11f1-b117-a7f1a948b52e",
-      "city": "Санкт-Петербург",
-      "title": "уборщик служебных помещений",
-      "emp": "СПБ ГБУ \"ЦЕНТР СОДЕЙСТВИЯ СЕМЕЙНОМУ ВОСПИТАНИЮ № 8\"",
-      "salary": "38 000 — 45 000 руб./мес.",
-      "loc": "Удаленно",
-      "tags": [
-        "Студентам"
-      ],
-      "part": false,
-      "perm": true,
-      "remote": true,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1027802738347/c7833b88-e255-11f1-b117-a7f1a948b52e"
-    },
-    {
-      "id": "7db5c944-6584-11f1-98c0-a9a9a5f8a21c",
-      "city": "Санкт-Петербург",
-      "title": "Врач-стоматолог детский",
-      "emp": "СПБ ГБУЗ \"ДЕТСКАЯ СТОМАТОЛОГИЧЕСКАЯ ПОЛИКЛИНИКА № 3\"",
-      "salary": "120 000 — 200 000 руб./мес.",
-      "loc": "Удаленно",
-      "tags": [
-        "Студентам"
-      ],
-      "part": true,
-      "perm": false,
-      "remote": true,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1027802492343/7db5c944-6584-11f1-98c0-a9a9a5f8a21c"
-    },
-    {
-      "id": "95506ab5-8a68-11ec-a92f-57fc951f3846",
-      "city": "Санкт-Петербург",
-      "title": "Системный администратор",
-      "emp": "СПБ ГАУ \"ДИРЕКЦИЯ ПО УПРАВЛЕНИЮ СПОРТИВНЫМИ СООРУЖЕНИЯМИ\"",
-      "salary": "50 000 — 61 200 руб./мес.",
-      "loc": "Удаленно",
-      "tags": [
-        "Студентам"
-      ],
-      "part": false,
-      "perm": true,
-      "remote": true,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/5067847533771/95506ab5-8a68-11ec-a92f-57fc951f3846"
-    },
-    {
-      "id": "545a8aa0-ed81-11f1-a8d1-0357da74a1ae",
-      "city": "Санкт-Петербург",
-      "title": "Уборщик производственных и служебных помещений",
-      "emp": "ГБДОУ ЦРР-ДЕТСКИЙ САД № 48 КРАСНОСЕЛЬСКОГО РАЙОНА СПБ",
-      "salary": "31 250 — 45 000 руб./мес.",
-      "loc": "Удаленно",
-      "tags": [
-        "Студентам"
-      ],
-      "part": false,
-      "perm": true,
-      "remote": true,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1027804602870/545a8aa0-ed81-11f1-a8d1-0357da74a1ae"
-    },
-    {
-      "id": "65908658-f8ee-11ef-b8fe-e7d0d2cf29b1",
-      "city": "Санкт-Петербург",
-      "title": "уборщица",
-      "emp": "СПБ ГБУ \"КДЦ \"МОСКОВСКИЙ\"",
-      "salary": "33 000 — 35 000 руб./мес.",
-      "loc": "Удаленно",
-      "tags": [
-        "Студентам"
-      ],
-      "part": true,
-      "perm": false,
-      "remote": true,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1037821048726/65908658-f8ee-11ef-b8fe-e7d0d2cf29b1"
-    },
-    {
-      "id": "dd8b8a88-facf-11f1-a438-33f305557f41",
-      "city": "Санкт-Петербург",
-      "title": "Уборщик производственных и служебных помещений",
-      "emp": "СПБ ГБУ \"КДЦ \"МОСКОВСКИЙ\"",
-      "salary": "36 000 руб./мес.",
-      "loc": "Удаленно",
-      "tags": [
-        "Студентам"
-      ],
-      "part": true,
-      "perm": false,
-      "remote": true,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1037821048726/dd8b8a88-facf-11f1-a438-33f305557f41"
-    },
-    {
-      "id": "99e8e448-c514-11f0-82a6-f10ff9b67cde",
-      "city": "Санкт-Петербург",
-      "title": "Уборщик производственных и служебных помещений",
-      "emp": "ООО \"МОЙКА 22\"",
-      "salary": "65 000 руб./мес.",
-      "loc": "Удаленно",
-      "tags": [
-        "Студентам"
-      ],
-      "part": true,
-      "perm": false,
-      "remote": true,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1037867009817/99e8e448-c514-11f0-82a6-f10ff9b67cde"
-    },
-    {
-      "id": "f95cd5cc-b902-11f1-8936-155fc3dbaa44",
-      "city": "Санкт-Петербург",
-      "title": "Специалист группы развития холодных продаж",
-      "emp": "ООО \"ДОКСИНБОКС\"",
-      "salary": "50 000 — 70 000 руб./мес.",
-      "loc": "Удаленно",
-      "tags": [
-        "Студентам"
-      ],
-      "part": false,
-      "perm": true,
-      "remote": true,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1147847551280/f95cd5cc-b902-11f1-8936-155fc3dbaa44"
-    },
-    {
-      "id": "18d75978-7c45-11f1-bfbc-a1d6d860641d",
-      "city": "Санкт-Петербург",
-      "title": "Специалист технической поддержки",
-      "emp": "ООО ИК \"СИБИНТЕК\"",
-      "salary": "50 000 — 60 000 руб./мес.",
-      "loc": "Удаленно",
-      "tags": [
-        "Студентам"
-      ],
-      "part": false,
-      "perm": true,
-      "remote": true,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1027700251314/18d75978-7c45-11f1-bfbc-a1d6d860641d"
-    },
-    {
-      "id": "75fdcdd6-9ba6-11f1-800d-3160d0db64b8",
-      "city": "Санкт-Петербург",
-      "title": "Уборщик производственных и служебных помещений",
-      "emp": "ГБОУ ШКОЛА № 53 ПРИМОРСКОГО РАЙОНА САНКТ-ПЕТЕРБУРГА",
-      "salary": "31 250 руб./мес.",
-      "loc": "Удаленно",
-      "tags": [
-        "Студентам"
-      ],
-      "part": false,
-      "perm": true,
-      "remote": true,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1027807585607/75fdcdd6-9ba6-11f1-800d-3160d0db64b8"
-    },
-    {
-      "id": "faa0ebf5-55f6-11ee-953c-8138dd12ddbf",
-      "city": "Санкт-Петербург",
-      "title": "уборщик служебных помещений",
-      "emp": "ГБОУ СОШ № 304 ЦЕНТРАЛЬНОГО РАЙОНА СПБ",
-      "salary": "31 500 руб./мес.",
-      "loc": "Удаленно",
-      "tags": [
-        "Студентам"
-      ],
-      "part": false,
-      "perm": true,
-      "remote": true,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1027809256617/faa0ebf5-55f6-11ee-953c-8138dd12ddbf"
-    },
-    {
-      "id": "e2b7eb08-c87c-11f1-9781-753202b4ca83",
-      "city": "Санкт-Петербург",
-      "title": "Уборщик производственных и служебных помещений",
-      "emp": "ООО \"ЭККАУНТ МЕНЕДЖМЕНТ\"",
-      "salary": "75 000 — 80 000 руб./мес.",
-      "loc": "Удаленно",
-      "tags": [
-        "Студентам"
-      ],
-      "part": false,
-      "perm": true,
-      "remote": true,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1077847203620/e2b7eb08-c87c-11f1-9781-753202b4ca83"
-    },
-    {
-      "id": "1274d5b8-c87d-11f1-a5f9-092714e38fda",
-      "city": "Санкт-Петербург",
-      "title": "Уборщик производственных и служебных помещений",
-      "emp": "ООО \"ЭККАУНТ МЕНЕДЖМЕНТ\"",
-      "salary": "100 000 руб./мес.",
-      "loc": "Удаленно",
-      "tags": [
-        "Студентам"
-      ],
-      "part": false,
-      "perm": true,
-      "remote": true,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1077847203620/1274d5b8-c87d-11f1-a5f9-092714e38fda"
-    },
-    {
-      "id": "45794a48-c87d-11f1-9781-753202b4ca83",
-      "city": "Санкт-Петербург",
-      "title": "Уборщик производственных и служебных помещений",
-      "emp": "ООО \"ЭККАУНТ МЕНЕДЖМЕНТ\"",
-      "salary": "87 000 — 97 000 руб./мес.",
-      "loc": "Удаленно",
-      "tags": [
-        "Студентам"
-      ],
-      "part": false,
-      "perm": true,
-      "remote": true,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1077847203620/45794a48-c87d-11f1-9781-753202b4ca83"
-    },
-    {
-      "id": "872217a8-236a-11f1-abba-8590e6dd5069",
-      "city": "Санкт-Петербург",
-      "title": "Буфетчик",
-      "emp": "СПБ ГБУЗ \"БОЛЬНИЦА ИМ.П.П.КАЩЕНКО\"",
-      "salary": "51 000 — 56 000 руб./мес.",
-      "loc": "Удаленно",
-      "tags": [
-        "Студентам"
-      ],
-      "part": true,
-      "perm": false,
-      "remote": true,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1024702086420/872217a8-236a-11f1-abba-8590e6dd5069"
-    },
-    {
-      "id": "22ced4e8-b682-11f1-80a9-795f97aab242",
-      "city": "Санкт-Петербург",
-      "title": "Комплектовщик изделий, полуфабрикатов и материалов",
-      "emp": "ООО \"НПФ \"ТЕХИНКОМ\"",
-      "salary": "65 000 руб./мес.",
-      "loc": "Удаленно",
-      "tags": [
-        "Студентам"
-      ],
-      "part": false,
-      "perm": true,
-      "remote": true,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1037816033530/22ced4e8-b682-11f1-80a9-795f97aab242"
-    },
-    {
-      "id": "cde6ddf0-b71d-11f1-80a9-795f97aab242",
-      "city": "Санкт-Петербург",
-      "title": "Оператор мотального оборудования",
-      "emp": "ООО \"ПНК ИМ. КИРОВА\"",
-      "salary": "50 000 — 70 000 руб./мес.",
-      "loc": "Удаленно",
-      "tags": [
-        "Студентам"
-      ],
-      "part": true,
-      "perm": false,
-      "remote": true,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1257800030432/cde6ddf0-b71d-11f1-80a9-795f97aab242"
-    },
-    {
-      "id": "1b1cd628-ac28-11f1-9f0e-a574101ccb6b",
-      "city": "Санкт-Петербург",
-      "title": "Уборщик служебных помещений ДПО № 39",
-      "emp": "СПБ ГБУЗ \"ГОРОДСКАЯ ПОЛИКЛИНИКА № 51\"",
-      "salary": "40 000 руб./мес.",
-      "loc": "Удаленно",
-      "tags": [
-        "Студентам"
-      ],
-      "part": false,
-      "perm": true,
-      "remote": true,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1037821049793/1b1cd628-ac28-11f1-9f0e-a574101ccb6b"
-    },
-    {
-      "id": "7d9a73b3-dbf5-11f0-a9f1-77001f7c3eff",
-      "city": "Санкт-Петербург",
-      "title": "Уборщик служебных помещений",
-      "emp": "ГБОУ СРЕДНЯЯ ШКОЛА № 12 С УГЛУБЛЕННЫМ ИЗУЧЕНИЕМ АНГЛИЙСКОГО ЯЗЫКА",
-      "salary": "31 250 руб./мес.",
-      "loc": "Удаленно",
-      "tags": [
-        "Студентам"
-      ],
-      "part": false,
-      "perm": true,
-      "remote": true,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1027800541735/7d9a73b3-dbf5-11f0-a9f1-77001f7c3eff"
-    },
-    {
-      "id": "bc0fdac9-5c9a-11f0-b938-d549be31d974",
-      "city": "Санкт-Петербург",
-      "title": "Рабочий зеленого хозяйства",
-      "emp": "СПБ ГКУ \"УПРАВЛЕНИЕ БЛАГОУСТРОЙСТВА ПУШКИНСКОГО РАЙОНА\"",
-      "salary": "45 000 — 60 000 руб./мес.",
-      "loc": "Удаленно",
-      "tags": [
-        "Студентам"
-      ],
-      "part": false,
-      "perm": true,
-      "remote": true,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1027809014507/bc0fdac9-5c9a-11f0-b938-d549be31d974"
-    },
-    {
-      "id": "c47755ff-9fb8-11f1-ae19-97b17645c340",
-      "city": "Санкт-Петербург",
-      "title": "Уборщик территорий",
-      "emp": "ГБДОУ ДЕТСКИЙ САД №24 ПРИМОРСКОГО РАЙОНА САНКТ-ПЕТЕРБУРГА",
-      "salary": "12 000 руб./мес.",
-      "loc": "Удаленно",
-      "tags": [
-        "Студентам"
-      ],
-      "part": true,
-      "perm": false,
-      "remote": true,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1027807584980/c47755ff-9fb8-11f1-ae19-97b17645c340"
-    },
-    {
-      "id": "c22141c5-f92d-11f1-91b9-951114c90074",
-      "city": "Санкт-Петербург",
-      "title": "Врач-дерматовенеролог",
-      "emp": "Гранти-мед",
-      "salary": "140 000 руб./мес.",
-      "loc": "Удаленно",
-      "tags": [
-        "Студентам"
-      ],
-      "part": false,
-      "perm": true,
-      "remote": true,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1027700404797/c22141c5-f92d-11f1-91b9-951114c90074"
-    },
-    {
       "id": "8a991288-e4e4-11f1-8b9b-2d3c6bbc3309",
       "city": "Санкт-Петербург",
       "title": "Менеджер-стажер",
@@ -2019,6 +1511,516 @@
       "noexp": true,
       "students": true,
       "url": "https://trudvsem.ru/vacancy/card/1027700404797/0e270274-db20-11f1-aba8-1fd56fe136f0"
+    },
+    {
+      "id": "a7783904-e72b-11f1-937e-27eb33efc54e",
+      "city": "Санкт-Петербург",
+      "title": "Сборщик заказов",
+      "emp": "Пятёрочка",
+      "salary": "66 700 — 86 900 руб./мес.",
+      "loc": "г. Санкт-Петербург, Дибуновская улица",
+      "tags": [
+        "Студентам"
+      ],
+      "part": false,
+      "perm": true,
+      "remote": false,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/1027700404797/a7783904-e72b-11f1-937e-27eb33efc54e"
+    },
+    {
+      "id": "62a6af84-526d-11f1-91cb-9da5efa2ae9c",
+      "city": "Санкт-Петербург",
+      "title": "Сборщик заказов",
+      "emp": "Пятёрочка",
+      "salary": "69 200 — 89 400 руб./мес.",
+      "loc": "г. Санкт-Петербург, г. Колпино",
+      "tags": [
+        "Студентам"
+      ],
+      "part": false,
+      "perm": true,
+      "remote": false,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/1027700404797/62a6af84-526d-11f1-91cb-9da5efa2ae9c"
+    },
+    {
+      "id": "a60123b4-e87b-11f1-9685-25bc63e7102f",
+      "city": "Санкт-Петербург",
+      "title": "Сборщик заказов",
+      "emp": "Пятёрочка",
+      "salary": "71 600 — 91 800 руб./мес.",
+      "loc": "г. Санкт-Петербург, Запорожская улица",
+      "tags": [
+        "Студентам"
+      ],
+      "part": false,
+      "perm": true,
+      "remote": false,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/1027700404797/a60123b4-e87b-11f1-9685-25bc63e7102f"
+    },
+    {
+      "id": "24c2b3f4-ed5c-11f1-ae9b-519116c21268",
+      "city": "Санкт-Петербург",
+      "title": "Сборщик заказов",
+      "emp": "Пятёрочка",
+      "salary": "66 500 — 98 800 руб./мес.",
+      "loc": "г. Санкт-Петербург, Космонавтов проспект",
+      "tags": [
+        "Студентам"
+      ],
+      "part": false,
+      "perm": true,
+      "remote": false,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/1027700404797/24c2b3f4-ed5c-11f1-ae9b-519116c21268"
+    },
+    {
+      "id": "ed629160-ea71-11f1-9685-25bc63e7102f",
+      "city": "Санкт-Петербург",
+      "title": "Сборщик заказов",
+      "emp": "Пятёрочка",
+      "salary": "71 600 — 91 800 руб./мес.",
+      "loc": "г. Санкт-Петербург, Бестужевская улица",
+      "tags": [
+        "Студентам"
+      ],
+      "part": false,
+      "perm": true,
+      "remote": false,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/1027700404797/ed629160-ea71-11f1-9685-25bc63e7102f"
+    },
+    {
+      "id": "446dabe4-6ae1-11f1-82d3-4739f76e2a4d",
+      "city": "Санкт-Петербург",
+      "title": "Сборщик заказов",
+      "emp": "Пятёрочка",
+      "salary": "71 600 — 91 800 руб./мес.",
+      "loc": "г. Санкт-Петербург, Парголово поселок",
+      "tags": [
+        "Студентам"
+      ],
+      "part": false,
+      "perm": true,
+      "remote": false,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/1027700404797/446dabe4-6ae1-11f1-82d3-4739f76e2a4d"
+    },
+    {
+      "id": "8bc87964-f29b-11f1-987c-1152bcbcd65c",
+      "city": "Санкт-Петербург",
+      "title": "Сборщик заказов",
+      "emp": "Пятёрочка",
+      "salary": "69 300 — 98 700 руб./мес.",
+      "loc": "г. Санкт-Петербург, Реки Смоленки набережная",
+      "tags": [
+        "Студентам"
+      ],
+      "part": false,
+      "perm": true,
+      "remote": false,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/1027700404797/8bc87964-f29b-11f1-987c-1152bcbcd65c"
+    },
+    {
+      "id": "5db52358-f86a-11f1-b557-3fe000a36d68",
+      "city": "Санкт-Петербург",
+      "title": "Кассир",
+      "emp": "ПАО \"МОСКОВСКИЙ КРЕДИТНЫЙ БАНК\"",
+      "salary": "81 000 руб./мес.",
+      "loc": "г. Санкт-Петербург, Звенигородская улица",
+      "tags": [
+        "Студентам"
+      ],
+      "part": false,
+      "perm": true,
+      "remote": false,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/1027739555282/5db52358-f86a-11f1-b557-3fe000a36d68"
+    },
+    {
+      "id": "81a91808-79ff-11f1-be4b-5ffb8b1668a9",
+      "city": "Санкт-Петербург",
+      "title": "Кассир",
+      "emp": "ООО \"РЕЗЕРВ\"",
+      "salary": "31 250 руб./мес.",
+      "loc": "г. Санкт-Петербург, Ветеранов проспект",
+      "tags": [
+        "Студентам"
+      ],
+      "part": true,
+      "perm": false,
+      "remote": false,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/1136027002055/81a91808-79ff-11f1-be4b-5ffb8b1668a9"
+    },
+    {
+      "id": "063d0b48-9714-11f1-8052-2ddcc586e5e8",
+      "city": "Санкт-Петербург",
+      "title": "Кассир",
+      "emp": "ООО \"РЕЗЕРВ\"",
+      "salary": "31 250 руб./мес.",
+      "loc": "г. Санкт-Петербург, Пограничника Гарькавого улица",
+      "tags": [
+        "Студентам"
+      ],
+      "part": true,
+      "perm": false,
+      "remote": false,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/1136027002055/063d0b48-9714-11f1-8052-2ddcc586e5e8"
+    },
+    {
+      "id": "ba228e18-de76-11f1-87a4-09d0e8c84613",
+      "city": "Санкт-Петербург",
+      "title": "Кассир",
+      "emp": "САНКТ-ПЕТЕРБУРГСКОЕ УПРАВЛЕНИЕ ПО ОРГАНИЗАЦИИ ОБЩЕСТВЕННОГО ПИТАНИЯ",
+      "salary": "55 595 руб./мес.",
+      "loc": "г. Санкт-Петербург, Высотная улица",
+      "tags": [
+        "Студентам"
+      ],
+      "part": false,
+      "perm": true,
+      "remote": false,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/9e768700-c3de-11f1-9a33-81fa0fc133be/ba228e18-de76-11f1-87a4-09d0e8c84613"
+    },
+    {
+      "id": "848ddec8-c248-11f1-a6ab-f7c7dbb1567d",
+      "city": "Санкт-Петербург",
+      "title": "Контролер-кассир",
+      "emp": "ООО \"ТОРГСЕРВИС 178\"",
+      "salary": "60 000 — 75 000 руб./мес.",
+      "loc": "г. Санкт-Петербург, Южное шоссе",
+      "tags": [
+        "Студентам"
+      ],
+      "part": true,
+      "perm": false,
+      "remote": false,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/1237800012493/848ddec8-c248-11f1-a6ab-f7c7dbb1567d"
+    },
+    {
+      "id": "a4730565-d672-11ec-ba0a-57fc951f3846",
+      "city": "Санкт-Петербург",
+      "title": "Кассир торгового зала",
+      "emp": "ООО \"ТОРГОВЫЙ ДОМ \"РЕАЛЪ\"",
+      "salary": "60 000 — 65 000 руб./мес.",
+      "loc": "г. Санкт-Петербург, Якорная улица",
+      "tags": [
+        "Студентам"
+      ],
+      "part": false,
+      "perm": true,
+      "remote": false,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/1099847003343/a4730565-d672-11ec-ba0a-57fc951f3846"
+    },
+    {
+      "id": "56d6bee8-9d3f-11f0-b214-efc3bb2eec02",
+      "city": "Санкт-Петербург",
+      "title": "Продавец-кассир",
+      "emp": "АО \"ДИКСИ ЮГ\"",
+      "salary": "56 448 — 62 092 руб./мес.",
+      "loc": "г. Санкт-Петербург, Муринская дорога",
+      "tags": [
+        "Студентам"
+      ],
+      "part": true,
+      "perm": false,
+      "remote": false,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/1035007202460/56d6bee8-9d3f-11f0-b214-efc3bb2eec02"
+    },
+    {
+      "id": "e7472438-9c97-11f1-8c80-c5846d5a8cb3",
+      "city": "Санкт-Петербург",
+      "title": "Продавец-кассир",
+      "emp": "АО \"ДИКСИ ЮГ\"",
+      "salary": "60 976 — 67 074 руб./мес.",
+      "loc": "г. Санкт-Петербург, Новочеркасский проспект",
+      "tags": [
+        "Студентам"
+      ],
+      "part": true,
+      "perm": false,
+      "remote": false,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/1035007202460/e7472438-9c97-11f1-8c80-c5846d5a8cb3"
+    },
+    {
+      "id": "d93a30d8-9f68-11f0-a18c-bdc82d0d5dcd",
+      "city": "Санкт-Петербург",
+      "title": "Продавец-кассир",
+      "emp": "АО \"ДИКСИ ЮГ\"",
+      "salary": "60 976 — 67 074 руб./мес.",
+      "loc": "г. Санкт-Петербург, Мечникова проспект",
+      "tags": [
+        "Студентам"
+      ],
+      "part": true,
+      "perm": false,
+      "remote": false,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/1035007202460/d93a30d8-9f68-11f0-a18c-bdc82d0d5dcd"
+    },
+    {
+      "id": "f4186e58-9566-11f0-844a-efc3bb2eec02",
+      "city": "Санкт-Петербург",
+      "title": "Продавец-кассир",
+      "emp": "АО \"ДИКСИ ЮГ\"",
+      "salary": "51 595 — 56 755 руб./мес.",
+      "loc": "г. Санкт-Петербург, Энгельса проспект",
+      "tags": [
+        "Студентам"
+      ],
+      "part": true,
+      "perm": false,
+      "remote": false,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/1035007202460/f4186e58-9566-11f0-844a-efc3bb2eec02"
+    },
+    {
+      "id": "6324eda8-9567-11f0-a327-abd4f0e64f6f",
+      "city": "Санкт-Петербург",
+      "title": "Продавец-кассир",
+      "emp": "АО \"ДИКСИ ЮГ\"",
+      "salary": "60 976 — 67 074 руб./мес.",
+      "loc": "г. Санкт-Петербург, Глухарская улица",
+      "tags": [
+        "Студентам"
+      ],
+      "part": true,
+      "perm": false,
+      "remote": false,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/1035007202460/6324eda8-9567-11f0-a327-abd4f0e64f6f"
+    },
+    {
+      "id": "c6f3b028-9565-11f0-844a-efc3bb2eec02",
+      "city": "Санкт-Петербург",
+      "title": "Продавец-кассир",
+      "emp": "АО \"ДИКСИ ЮГ\"",
+      "salary": "51 595 — 56 755 руб./мес.",
+      "loc": "г. Санкт-Петербург, Тореза проспект",
+      "tags": [
+        "Студентам"
+      ],
+      "part": true,
+      "perm": false,
+      "remote": false,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/1035007202460/c6f3b028-9565-11f0-844a-efc3bb2eec02"
+    },
+    {
+      "id": "98aa4810-9564-11f0-9320-bdc82d0d5dcd",
+      "city": "Санкт-Петербург",
+      "title": "Продавец-кассир",
+      "emp": "АО \"ДИКСИ ЮГ\"",
+      "salary": "60 976 — 67 074 руб./мес.",
+      "loc": "г. Санкт-Петербург, Суздальское шоссе",
+      "tags": [
+        "Студентам"
+      ],
+      "part": true,
+      "perm": false,
+      "remote": false,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/1035007202460/98aa4810-9564-11f0-9320-bdc82d0d5dcd"
+    },
+    {
+      "id": "6301c578-a4e2-11f0-a18c-bdc82d0d5dcd",
+      "city": "Санкт-Петербург",
+      "title": "Продавец-кассир",
+      "emp": "АО \"ДИКСИ ЮГ\"",
+      "salary": "60 976 — 67 074 руб./мес.",
+      "loc": "г. Санкт-Петербург, Новочеркасский проспект",
+      "tags": [
+        "Студентам"
+      ],
+      "part": true,
+      "perm": false,
+      "remote": false,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/1035007202460/6301c578-a4e2-11f0-a18c-bdc82d0d5dcd"
+    },
+    {
+      "id": "ca6116d8-a4e2-11f0-b214-efc3bb2eec02",
+      "city": "Санкт-Петербург",
+      "title": "Продавец-кассир",
+      "emp": "АО \"ДИКСИ ЮГ\"",
+      "salary": "60 976 — 67 074 руб./мес.",
+      "loc": "г. Санкт-Петербург, Российский проспект",
+      "tags": [
+        "Студентам"
+      ],
+      "part": true,
+      "perm": false,
+      "remote": false,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/1035007202460/ca6116d8-a4e2-11f0-b214-efc3bb2eec02"
+    },
+    {
+      "id": "2ce40830-9566-11f0-9320-bdc82d0d5dcd",
+      "city": "Санкт-Петербург",
+      "title": "Продавец-кассир",
+      "emp": "АО \"ДИКСИ ЮГ\"",
+      "salary": "56 286 — 61 914 руб./мес.",
+      "loc": "г. Санкт-Петербург, Савушкина улица",
+      "tags": [
+        "Студентам"
+      ],
+      "part": true,
+      "perm": false,
+      "remote": false,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/1035007202460/2ce40830-9566-11f0-9320-bdc82d0d5dcd"
+    },
+    {
+      "id": "f11d46f8-a4e1-11f0-8bdd-abd4f0e64f6f",
+      "city": "Санкт-Петербург",
+      "title": "Продавец-кассир",
+      "emp": "АО \"ДИКСИ ЮГ\"",
+      "salary": "51 595 — 56 755 руб./мес.",
+      "loc": "г. Санкт-Петербург, Маршала Блюхера проспект",
+      "tags": [
+        "Студентам"
+      ],
+      "part": true,
+      "perm": false,
+      "remote": false,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/1035007202460/f11d46f8-a4e1-11f0-8bdd-abd4f0e64f6f"
+    },
+    {
+      "id": "f8356770-9f68-11f0-8bdd-abd4f0e64f6f",
+      "city": "Санкт-Петербург",
+      "title": "Продавец-кассир",
+      "emp": "АО \"ДИКСИ ЮГ\"",
+      "salary": "60 976 — 67 074 руб./мес.",
+      "loc": "г. Санкт-Петербург, Замшина улица",
+      "tags": [
+        "Студентам"
+      ],
+      "part": true,
+      "perm": false,
+      "remote": false,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/1035007202460/f8356770-9f68-11f0-8bdd-abd4f0e64f6f"
+    },
+    {
+      "id": "30be9f68-c5ef-11f0-a43c-35f711811e40",
+      "city": "Санкт-Петербург",
+      "title": "Продавец-кассир",
+      "emp": "АО \"ДИКСИ ЮГ\"",
+      "salary": "51 595 — 56 755 руб./мес.",
+      "loc": "г. Санкт-Петербург, Озерки территория",
+      "tags": [
+        "Студентам"
+      ],
+      "part": true,
+      "perm": false,
+      "remote": false,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/1035007202460/30be9f68-c5ef-11f0-a43c-35f711811e40"
+    },
+    {
+      "id": "72f879e8-9f67-11f0-8bdd-abd4f0e64f6f",
+      "city": "Санкт-Петербург",
+      "title": "Продавец-кассир",
+      "emp": "АО \"ДИКСИ ЮГ\"",
+      "salary": "51 595 — 56 755 руб./мес.",
+      "loc": "г. Санкт-Петербург, Революции шоссе",
+      "tags": [
+        "Студентам"
+      ],
+      "part": true,
+      "perm": false,
+      "remote": false,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/1035007202460/72f879e8-9f67-11f0-8bdd-abd4f0e64f6f"
+    },
+    {
+      "id": "da6efcc8-9f67-11f0-a18c-bdc82d0d5dcd",
+      "city": "Санкт-Петербург",
+      "title": "Продавец-кассир",
+      "emp": "АО \"ДИКСИ ЮГ\"",
+      "salary": "51 595 — 56 755 руб./мес.",
+      "loc": "г. Санкт-Петербург, Просвещения проспект",
+      "tags": [
+        "Студентам"
+      ],
+      "part": true,
+      "perm": false,
+      "remote": false,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/1035007202460/da6efcc8-9f67-11f0-a18c-bdc82d0d5dcd"
+    },
+    {
+      "id": "eec1a8f8-9565-11f0-844a-efc3bb2eec02",
+      "city": "Санкт-Петербург",
+      "title": "Продавец-кассир",
+      "emp": "АО \"ДИКСИ ЮГ\"",
+      "salary": "60 976 — 67 074 руб./мес.",
+      "loc": "г. Санкт-Петербург, Испытателей проспект",
+      "tags": [
+        "Студентам"
+      ],
+      "part": true,
+      "perm": false,
+      "remote": false,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/1035007202460/eec1a8f8-9565-11f0-844a-efc3bb2eec02"
+    },
+    {
+      "id": "40820138-9566-11f0-a327-abd4f0e64f6f",
+      "city": "Санкт-Петербург",
+      "title": "Продавец-кассир",
+      "emp": "АО \"ДИКСИ ЮГ\"",
+      "salary": "60 976 — 67 074 руб./мес.",
+      "loc": "г. Санкт-Петербург, Савушкина улица",
+      "tags": [
+        "Студентам"
+      ],
+      "part": true,
+      "perm": false,
+      "remote": false,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/1035007202460/40820138-9566-11f0-a327-abd4f0e64f6f"
     },
     {
       "id": "4ede2600-9c59-11f1-9fec-876800c2b0fe",
