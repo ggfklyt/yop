@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T11:50:53.994Z",
+  "updatedAt": "2026-12-23T19:04:38.582Z",
   "source": "trudvsem.ru",
   "vacancies": [
     {
@@ -144,23 +144,6 @@
       "noexp": false,
       "students": false,
       "url": "https://trudvsem.ru/vacancy/card/1207700399356/1707c5d9-08ba-11f0-a533-cb26dff57dd7"
-    },
-    {
-      "id": "41aba154-e746-11f1-b395-513895975ded",
-      "city": "Москва",
-      "title": "Чат-менеджер",
-      "emp": "ИП Алиев Руслан Чингизович",
-      "salary": "45 000 — 78 000 руб./мес.",
-      "loc": "Удаленно",
-      "tags": [
-        "Студентам"
-      ],
-      "part": false,
-      "perm": true,
-      "remote": true,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/5147746474134/41aba154-e746-11f1-b395-513895975ded"
     },
     {
       "id": "832088d8-081c-11f1-93cf-9fd44cff2ded",
@@ -495,6 +478,23 @@
       "noexp": true,
       "students": true,
       "url": "https://trudvsem.ru/vacancy/card/1057749068002/607e06fc-0fd8-11f0-a05c-cb26dff57dd7"
+    },
+    {
+      "id": "92e72bd8-dfdf-11f0-8267-f1182d825d16",
+      "city": "Москва",
+      "title": "Дворник",
+      "emp": "ГБУ \"ЖИЛИЩНИК РАЙОНА ТРОПАРЕВО-НИКУЛИНО\"",
+      "salary": "40 000 — 75 000 руб./мес.",
+      "loc": "Удаленно",
+      "tags": [
+        "Студентам"
+      ],
+      "part": false,
+      "perm": true,
+      "remote": true,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/5137746228087/92e72bd8-dfdf-11f0-8267-f1182d825d16"
     },
     {
       "id": "bc9e7534-e3f5-11f1-bf7a-5bdb7c0889f1",
@@ -835,6 +835,23 @@
       "url": "https://trudvsem.ru/vacancy/card/1027700404797/3ab10d40-f2f0-11f0-9d81-6f90a83762a8"
     },
     {
+      "id": "ca609400-d1b8-11f0-b8ac-71001667fd17",
+      "city": "Москва",
+      "title": "Менеджер в отдел продаж (м. Митино)",
+      "emp": "ИНКОМ - Недвижимость",
+      "salary": "150 000 руб./мес.",
+      "loc": "г. Москва, Митинская улица",
+      "tags": [
+        "Студентам"
+      ],
+      "part": false,
+      "perm": true,
+      "remote": false,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/1027700404797/ca609400-d1b8-11f0-b8ac-71001667fd17"
+    },
+    {
       "id": "e7c20f90-d03e-11f0-bcf8-234333cdfef6",
       "city": "Москва",
       "title": "Риелтор по недвижимости",
@@ -884,23 +901,6 @@
       "noexp": true,
       "students": true,
       "url": "https://trudvsem.ru/vacancy/card/1027700404797/9cb4e740-d122-11f0-92f3-49e48599b3b1"
-    },
-    {
-      "id": "ca609400-d1b8-11f0-b8ac-71001667fd17",
-      "city": "Москва",
-      "title": "Менеджер в отдел продаж (м. Митино)",
-      "emp": "ИНКОМ - Недвижимость",
-      "salary": "150 000 руб./мес.",
-      "loc": "г. Москва, Митинская улица",
-      "tags": [
-        "Студентам"
-      ],
-      "part": false,
-      "perm": true,
-      "remote": false,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1027700404797/ca609400-d1b8-11f0-b8ac-71001667fd17"
     },
     {
       "id": "afc577f5-9b02-11f1-94f3-cd1e75b47adf",
@@ -1817,6 +1817,23 @@
       "url": "https://trudvsem.ru/vacancy/card/324632700033689/77345a19-5f2e-11f1-aaeb-750452cc88fa"
     },
     {
+      "id": "8d62f65c-cf49-11ef-9c99-d549be31d974",
+      "city": "Санкт-Петербург",
+      "title": "водитель",
+      "emp": "САНКТ-ПЕТЕРБУРГСКИЙ ГОРОДСКОЙ СУД",
+      "salary": "55 000 — 80 000 руб./мес.",
+      "loc": "г. Санкт-Петербург, Бассейная улица",
+      "tags": [
+        "Студентам"
+      ],
+      "part": false,
+      "perm": true,
+      "remote": false,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/1037867015207/8d62f65c-cf49-11ef-9c99-d549be31d974"
+    },
+    {
       "id": "e8b1e72a-ee8c-11ef-a7d0-d549be31d974",
       "city": "Санкт-Петербург",
       "title": "Кладовщик",
@@ -2002,23 +2019,6 @@
       "noexp": true,
       "students": true,
       "url": "https://trudvsem.ru/vacancy/card/1027700404797/977ec0f4-eb9f-11f1-a841-8f2a7566585c"
-    },
-    {
-      "id": "aae44a54-a5ce-11f1-a130-11b00fc31179",
-      "city": "Санкт-Петербург",
-      "title": "Сборщик заказов",
-      "emp": "Пятёрочка",
-      "salary": "69 200 — 89 400 руб./мес.",
-      "loc": "г. Санкт-Петербург, г. Петергоф",
-      "tags": [
-        "Студентам"
-      ],
-      "part": false,
-      "perm": true,
-      "remote": false,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1027700404797/aae44a54-a5ce-11f1-a130-11b00fc31179"
     },
     {
       "id": "4ede2600-9c59-11f1-9fec-876800c2b0fe",
