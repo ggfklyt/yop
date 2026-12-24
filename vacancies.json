@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T11:46:09.031Z",
+  "updatedAt": "2026-12-24T18:56:45.088Z",
   "source": "trudvsem.ru",
   "vacancies": [
     {
@@ -2546,6 +2546,23 @@
       "url": "https://trudvsem.ru/vacancy/card/1247300008460/2013b508-b704-11f0-a1f0-cffd1e1c368e"
     },
     {
+      "id": "b8aba688-fb5e-11f0-92a3-c18feac190ff",
+      "city": "Екатеринбург",
+      "title": "Кассир (билетный)",
+      "emp": "АО \"ФПК\"",
+      "salary": "37 994 руб./мес.",
+      "loc": "Свердловская область, г. Екатеринбург",
+      "tags": [
+        "Студентам"
+      ],
+      "part": true,
+      "perm": false,
+      "remote": false,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/1097746772738/b8aba688-fb5e-11f0-92a3-c18feac190ff"
+    },
+    {
       "id": "1842917e-a6a0-11f1-8a32-2b6903e6a9c2",
       "city": "Екатеринбург",
       "title": "контролер-кассир",
@@ -2612,23 +2629,6 @@
       "noexp": true,
       "students": true,
       "url": "https://trudvsem.ru/vacancy/card/1069670118044/c661c37e-a6a0-11f1-8a32-2b6903e6a9c2"
-    },
-    {
-      "id": "b8aba688-fb5e-11f0-92a3-c18feac190ff",
-      "city": "Екатеринбург",
-      "title": "Кассир (билетный)",
-      "emp": "АО \"ФПК\"",
-      "salary": "37 994 руб./мес.",
-      "loc": "Свердловская область, г. Екатеринбург",
-      "tags": [
-        "Студентам"
-      ],
-      "part": true,
-      "perm": false,
-      "remote": false,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1097746772738/b8aba688-fb5e-11f0-92a3-c18feac190ff"
     },
     {
       "id": "a3fc7e74-c8dc-11f1-b822-91847763a561",
