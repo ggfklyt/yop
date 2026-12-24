@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T19:04:38.582Z",
+  "updatedAt": "2026-12-24T00:28:47.177Z",
   "source": "trudvsem.ru",
   "vacancies": [
     {
@@ -752,6 +752,23 @@
       "url": "https://trudvsem.ru/vacancy/card/5147746474134/b85c0784-9bde-11f1-9fac-c1f46a4ec373"
     },
     {
+      "id": "af11fd70-e714-11f1-8a4f-2d92a80f996b",
+      "city": "Москва",
+      "title": "Стажер Инженер по автоматизированному тестированию (Python) [MWS DevRails, МТС Веб Сервисы]",
+      "emp": "МТС",
+      "salary": "от 27 094 руб./мес.",
+      "loc": "г. Москва, Замоскворецкая линия метро Технопарк",
+      "tags": [
+        "Студентам"
+      ],
+      "part": false,
+      "perm": true,
+      "remote": false,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/7226c750-02f1-11eb-8600-bfd13399602c/af11fd70-e714-11f1-8a4f-2d92a80f996b"
+    },
+    {
       "id": "e6feff75-2208-11f1-82ef-d9ccb3d1ca6b",
       "city": "Москва",
       "title": "Менеджер по недвижимости / Риелтор",
@@ -782,23 +799,6 @@
       "noexp": false,
       "students": false,
       "url": "https://trudvsem.ru/vacancy/card/1097746859715/1d9b24c8-dcc9-11f1-962a-c1ee2345dc14"
-    },
-    {
-      "id": "af11fd70-e714-11f1-8a4f-2d92a80f996b",
-      "city": "Москва",
-      "title": "Стажер Инженер по автоматизированному тестированию (Python) [MWS DevRails, МТС Веб Сервисы]",
-      "emp": "МТС",
-      "salary": "от 27 094 руб./мес.",
-      "loc": "г. Москва, Замоскворецкая линия метро Технопарк",
-      "tags": [
-        "Студентам"
-      ],
-      "part": false,
-      "perm": true,
-      "remote": false,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/7226c750-02f1-11eb-8600-bfd13399602c/af11fd70-e714-11f1-8a4f-2d92a80f996b"
     },
     {
       "id": "f233a640-5046-11f1-a1d9-b5efdd8f67a5",
@@ -833,23 +833,6 @@
       "noexp": true,
       "students": true,
       "url": "https://trudvsem.ru/vacancy/card/1027700404797/3ab10d40-f2f0-11f0-9d81-6f90a83762a8"
-    },
-    {
-      "id": "ca609400-d1b8-11f0-b8ac-71001667fd17",
-      "city": "Москва",
-      "title": "Менеджер в отдел продаж (м. Митино)",
-      "emp": "ИНКОМ - Недвижимость",
-      "salary": "150 000 руб./мес.",
-      "loc": "г. Москва, Митинская улица",
-      "tags": [
-        "Студентам"
-      ],
-      "part": false,
-      "perm": true,
-      "remote": false,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1027700404797/ca609400-d1b8-11f0-b8ac-71001667fd17"
     },
     {
       "id": "e7c20f90-d03e-11f0-bcf8-234333cdfef6",
@@ -954,12 +937,12 @@
       "url": "https://trudvsem.ru/vacancy/card/1027700404797/63ecbdb0-d100-11f0-92f3-49e48599b3b1"
     },
     {
-      "id": "bc96e3e5-fdfb-11f1-897a-610fd68c61ee",
+      "id": "ca609400-d1b8-11f0-b8ac-71001667fd17",
       "city": "Москва",
-      "title": "Агент по продаже недвижимости",
+      "title": "Менеджер в отдел продаж (м. Митино)",
       "emp": "ИНКОМ - Недвижимость",
       "salary": "150 000 руб./мес.",
-      "loc": "г. Москва, Фролов переулок",
+      "loc": "г. Москва, Митинская улица",
       "tags": [
         "Студентам"
       ],
@@ -968,7 +951,7 @@
       "remote": false,
       "noexp": true,
       "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1027700404797/bc96e3e5-fdfb-11f1-897a-610fd68c61ee"
+      "url": "https://trudvsem.ru/vacancy/card/1027700404797/ca609400-d1b8-11f0-b8ac-71001667fd17"
     },
     {
       "id": "c06989e0-f2e5-11f0-b54e-c1003a321b61",
@@ -1003,6 +986,23 @@
       "noexp": true,
       "students": true,
       "url": "https://trudvsem.ru/vacancy/card/1027700404797/eeb9d035-d03e-11f0-b8ac-71001667fd17"
+    },
+    {
+      "id": "bdcfd405-f7a3-11f1-a104-956c0a75824b",
+      "city": "Москва",
+      "title": "Эксперт по работе с недвижимостью (вторичный рынок)",
+      "emp": "ИНКОМ - Недвижимость",
+      "salary": "150 000 руб./мес.",
+      "loc": "г. Москва, 3-й Митинский переулок",
+      "tags": [
+        "Студентам"
+      ],
+      "part": false,
+      "perm": true,
+      "remote": false,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/1027700404797/bdcfd405-f7a3-11f1-a104-956c0a75824b"
     },
     {
       "id": "fc32cbf4-ea40-11f1-a8db-610075b84681",
