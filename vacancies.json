@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T06:10:33.740Z",
+  "updatedAt": "2026-12-26T15:07:10.740Z",
   "source": "trudvsem.ru",
   "vacancies": [
     {
@@ -82,23 +82,6 @@
       "noexp": true,
       "students": true,
       "url": "https://trudvsem.ru/vacancy/card/1027700404797/64f16405-f3a9-11f1-b0d1-8fdc80035b08"
-    },
-    {
-      "id": "28ef1fc0-f20a-11f0-ba7d-9959eb3311ba",
-      "city": "Москва",
-      "title": "Уборщик производственных и служебных помещений",
-      "emp": "ООО \"АТТ ГРУПП\"",
-      "salary": "40 000 руб./мес.",
-      "loc": "Удаленно",
-      "tags": [
-        "Студентам"
-      ],
-      "part": false,
-      "perm": true,
-      "remote": true,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1107746942148/28ef1fc0-f20a-11f0-ba7d-9959eb3311ba"
     },
     {
       "id": "6210d516-c611-11f1-aa68-7523fb122f6d",
@@ -263,23 +246,6 @@
       "url": "https://trudvsem.ru/vacancy/card/1157746517653/62a165b8-d11c-11f1-bf21-47dd84891f4f"
     },
     {
-      "id": "1d8fedf8-494c-11f1-b4d8-b7a0ba5a93f0",
-      "city": "Москва",
-      "title": "Санитарка/ Санитар оперблока",
-      "emp": "АО \"К+31\"",
-      "salary": "88 000 руб./мес.",
-      "loc": "Удаленно",
-      "tags": [
-        "Студентам"
-      ],
-      "part": false,
-      "perm": true,
-      "remote": true,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1117746085490/1d8fedf8-494c-11f1-b4d8-b7a0ba5a93f0"
-    },
-    {
       "id": "7120e788-494c-11f1-b4d8-b7a0ba5a93f0",
       "city": "Москва",
       "title": "Санитарка/ Санитар оперблока",
@@ -295,6 +261,23 @@
       "noexp": true,
       "students": true,
       "url": "https://trudvsem.ru/vacancy/card/1117746085490/7120e788-494c-11f1-b4d8-b7a0ba5a93f0"
+    },
+    {
+      "id": "1d8fedf8-494c-11f1-b4d8-b7a0ba5a93f0",
+      "city": "Москва",
+      "title": "Санитарка/ Санитар оперблока",
+      "emp": "АО \"К+31\"",
+      "salary": "88 000 руб./мес.",
+      "loc": "Удаленно",
+      "tags": [
+        "Студентам"
+      ],
+      "part": false,
+      "perm": true,
+      "remote": true,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/1117746085490/1d8fedf8-494c-11f1-b4d8-b7a0ba5a93f0"
     },
     {
       "id": "4dba37fa-e993-11f1-a8d1-0357da74a1ae",
@@ -314,23 +297,6 @@
       "url": "https://trudvsem.ru/vacancy/card/325620000019525/4dba37fa-e993-11f1-a8d1-0357da74a1ae"
     },
     {
-      "id": "481396d8-f243-11f1-b85c-01c9081a8830",
-      "city": "Москва",
-      "title": "Дворник",
-      "emp": "ГБУ \"ЖИЛИЩНИК РАЙОНА ТРОИЦК\"",
-      "salary": "90 000 — 110 000 руб./мес.",
-      "loc": "Удаленно",
-      "tags": [
-        "Студентам"
-      ],
-      "part": false,
-      "perm": true,
-      "remote": true,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1247700685616/481396d8-f243-11f1-b85c-01c9081a8830"
-    },
-    {
       "id": "f2194908-37f3-11f1-893d-d9cbc9403423",
       "city": "Москва",
       "title": "Санитарка / Санитар",
@@ -348,21 +314,21 @@
       "url": "https://trudvsem.ru/vacancy/card/1117746085490/f2194908-37f3-11f1-893d-d9cbc9403423"
     },
     {
-      "id": "c2c2d1c0-f473-11f1-8790-13ebd1b81b4b",
+      "id": "481396d8-f243-11f1-b85c-01c9081a8830",
       "city": "Москва",
-      "title": "Уборщик производственных и служебных помещений",
-      "emp": "ГБУ ДО МКСШОР \"ЗАПАД\"",
-      "salary": "70 000 — 80 000 руб./мес.",
+      "title": "Дворник",
+      "emp": "ГБУ \"ЖИЛИЩНИК РАЙОНА ТРОИЦК\"",
+      "salary": "90 000 — 110 000 руб./мес.",
       "loc": "Удаленно",
       "tags": [
         "Студентам"
       ],
-      "part": true,
-      "perm": false,
+      "part": false,
+      "perm": true,
       "remote": true,
       "noexp": true,
       "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1037739323533/c2c2d1c0-f473-11f1-8790-13ebd1b81b4b"
+      "url": "https://trudvsem.ru/vacancy/card/1247700685616/481396d8-f243-11f1-b85c-01c9081a8830"
     },
     {
       "id": "12ee9598-1135-11f0-9fc9-e7d0d2cf29b1",
@@ -380,6 +346,23 @@
       "noexp": true,
       "students": true,
       "url": "https://trudvsem.ru/vacancy/card/1027739050866/12ee9598-1135-11f0-9fc9-e7d0d2cf29b1"
+    },
+    {
+      "id": "c2c2d1c0-f473-11f1-8790-13ebd1b81b4b",
+      "city": "Москва",
+      "title": "Уборщик производственных и служебных помещений",
+      "emp": "ГБУ ДО МКСШОР \"ЗАПАД\"",
+      "salary": "70 000 — 80 000 руб./мес.",
+      "loc": "Удаленно",
+      "tags": [
+        "Студентам"
+      ],
+      "part": true,
+      "perm": false,
+      "remote": true,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/1037739323533/c2c2d1c0-f473-11f1-8790-13ebd1b81b4b"
     },
     {
       "id": "5ef113d0-bb0a-11f0-93eb-c3084e6d8ff5",
@@ -497,6 +480,21 @@
       "noexp": true,
       "students": true,
       "url": "https://trudvsem.ru/vacancy/card/1027739779462/fd0a9b76-1968-11f1-9400-77331f4f74d5"
+    },
+    {
+      "id": "8b2daec0-7e6c-11f0-bf79-d36f4c8f3065",
+      "city": "Москва",
+      "title": "Врач-ЛОР",
+      "emp": "Многопрофильная Медицинская Клиника \"ЕВРОМЕДКЛИНИК 24\"",
+      "salary": "200 000 — 250 000 руб./мес.",
+      "loc": "Удаленно",
+      "tags": [],
+      "part": false,
+      "perm": true,
+      "remote": true,
+      "noexp": false,
+      "students": false,
+      "url": "https://trudvsem.ru/vacancy/card/1027700404797/8b2daec0-7e6c-11f0-bf79-d36f4c8f3065"
     },
     {
       "id": "bc9e7534-e3f5-11f1-bf7a-5bdb7c0889f1",
@@ -737,23 +735,6 @@
       "url": "https://trudvsem.ru/vacancy/card/1157746363994/829c26e0-711c-11f0-be14-d549be31d974"
     },
     {
-      "id": "af11fd70-e714-11f1-8a4f-2d92a80f996b",
-      "city": "Москва",
-      "title": "Стажер Инженер по автоматизированному тестированию (Python) [MWS DevRails, МТС Веб Сервисы]",
-      "emp": "МТС",
-      "salary": "от 27 094 руб./мес.",
-      "loc": "г. Москва, Замоскворецкая линия метро Технопарк",
-      "tags": [
-        "Студентам"
-      ],
-      "part": false,
-      "perm": true,
-      "remote": false,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/7226c750-02f1-11eb-8600-bfd13399602c/af11fd70-e714-11f1-8a4f-2d92a80f996b"
-    },
-    {
       "id": "e6feff75-2208-11f1-82ef-d9ccb3d1ca6b",
       "city": "Москва",
       "title": "Менеджер по недвижимости / Риелтор",
@@ -784,6 +765,23 @@
       "noexp": false,
       "students": false,
       "url": "https://trudvsem.ru/vacancy/card/1097746859715/1d9b24c8-dcc9-11f1-962a-c1ee2345dc14"
+    },
+    {
+      "id": "af11fd70-e714-11f1-8a4f-2d92a80f996b",
+      "city": "Москва",
+      "title": "Стажер Инженер по автоматизированному тестированию (Python) [MWS DevRails, МТС Веб Сервисы]",
+      "emp": "МТС",
+      "salary": "от 27 094 руб./мес.",
+      "loc": "г. Москва, Замоскворецкая линия метро Технопарк",
+      "tags": [
+        "Студентам"
+      ],
+      "part": false,
+      "perm": true,
+      "remote": false,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/7226c750-02f1-11eb-8600-bfd13399602c/af11fd70-e714-11f1-8a4f-2d92a80f996b"
     },
     {
       "id": "f233a640-5046-11f1-a1d9-b5efdd8f67a5",
@@ -939,6 +937,21 @@
       "url": "https://trudvsem.ru/vacancy/card/1027700404797/63ecbdb0-d100-11f0-92f3-49e48599b3b1"
     },
     {
+      "id": "d61f6274-5db9-11f1-a1a8-d94d829abf3c",
+      "city": "Москва",
+      "title": "Барбер",
+      "emp": "ИНДИВИДУАЛЬНЫЙ ПРЕДПРИНИМАТЕЛЬ МАРТЫНОВ ВЯЧЕСЛАВ ЕВГЕНЬЕВИЧ",
+      "salary": "80 000 — 180 000 руб./мес.",
+      "loc": "г. Москва, Декабристов улица",
+      "tags": [],
+      "part": true,
+      "perm": false,
+      "remote": false,
+      "noexp": false,
+      "students": false,
+      "url": "https://trudvsem.ru/vacancy/card/5147746474134/d61f6274-5db9-11f1-a1a8-d94d829abf3c"
+    },
+    {
       "id": "bc96e3e5-fdfb-11f1-897a-610fd68c61ee",
       "city": "Москва",
       "title": "Агент по продаже недвижимости",
@@ -988,23 +1001,6 @@
       "noexp": true,
       "students": true,
       "url": "https://trudvsem.ru/vacancy/card/1027700404797/eeb9d035-d03e-11f0-b8ac-71001667fd17"
-    },
-    {
-      "id": "bdcfd405-f7a3-11f1-a104-956c0a75824b",
-      "city": "Москва",
-      "title": "Эксперт по работе с недвижимостью (вторичный рынок)",
-      "emp": "ИНКОМ - Недвижимость",
-      "salary": "150 000 руб./мес.",
-      "loc": "г. Москва, 3-й Митинский переулок",
-      "tags": [
-        "Студентам"
-      ],
-      "part": false,
-      "perm": true,
-      "remote": false,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1027700404797/bdcfd405-f7a3-11f1-a104-956c0a75824b"
     },
     {
       "id": "fc32cbf4-ea40-11f1-a8db-610075b84681",
@@ -1838,7 +1834,7 @@
       "city": "Санкт-Петербург",
       "title": "Администратор",
       "emp": "JOBCART.RU",
-      "salary": "70 000 — 100 000 руб./мес.",
+      "salary": "70 000 — 110 000 руб./мес.",
       "loc": "г. Санкт-Петербург, Мебельная улица",
       "tags": [
         "Студентам"
@@ -1970,11 +1966,11 @@
       "url": "https://trudvsem.ru/vacancy/card/1027812406687/826c7d68-a2e3-11f1-8f65-7f3d797fed49"
     },
     {
-      "id": "b79255f6-ffaa-11f1-b28d-174f9010316c",
+      "id": "e7506032-0073-11f2-b28d-9d83c10b654d",
       "city": "Санкт-Петербург",
       "title": "Администратор",
       "emp": "ООО \"Джобкарт\"",
-      "salary": "70 000 — 100 000 руб./мес.",
+      "salary": "70 000 — 110 000 руб./мес.",
       "loc": "г. Санкт-Петербург, Мебельная улица",
       "tags": [],
       "part": true,
@@ -1982,7 +1978,7 @@
       "remote": false,
       "noexp": false,
       "students": false,
-      "url": "https://trudvsem.ru/vacancy/card/5147746474134/b79255f6-ffaa-11f1-b28d-174f9010316c"
+      "url": "https://trudvsem.ru/vacancy/card/5147746474134/e7506032-0073-11f2-b28d-9d83c10b654d"
     },
     {
       "id": "2ffdf4d5-89ae-11ec-aae7-550ed7335bbe",
@@ -2440,23 +2436,6 @@
       "url": "https://trudvsem.ru/vacancy/card/1115543032890/082a28a8-0571-11f1-8a1f-09ba9925910c"
     },
     {
-      "id": "1ec9c3e1-0011-11f2-b28d-b373b0fc76a6",
-      "city": "Екатеринбург",
-      "title": "Сборщик заказов в Гипермаркет (Екатеринбург, Краснолесья, 133)",
-      "emp": "МАГНИТ, Розничная сеть",
-      "salary": "55 000 — 93 200 руб./мес.",
-      "loc": "Свердловская область, г. Екатеринбург",
-      "tags": [
-        "Студентам"
-      ],
-      "part": false,
-      "perm": true,
-      "remote": false,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/7226c750-02f1-11eb-8600-bfd13399602c/1ec9c3e1-0011-11f2-b28d-b373b0fc76a6"
-    },
-    {
       "id": "c0b5b8b8-feb0-11f1-a7e7-17b70b57bbb0",
       "city": "Екатеринбург",
       "title": "Администратор-оператор",
@@ -2729,23 +2708,6 @@
       "url": "https://trudvsem.ru/vacancy/card/1027700404797/2d595604-5265-11f1-a4da-93e549eeb61c"
     },
     {
-      "id": "edee3ee4-6975-11f1-b292-77cedb184e42",
-      "city": "Екатеринбург",
-      "title": "Продавец-кассир",
-      "emp": "Пятёрочка",
-      "salary": "50 200 — 67 800 руб./мес.",
-      "loc": "Свердловская область, г. Екатеринбург",
-      "tags": [
-        "Студентам"
-      ],
-      "part": false,
-      "perm": true,
-      "remote": false,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1027700404797/edee3ee4-6975-11f1-b292-77cedb184e42"
-    },
-    {
       "id": "659cc5d4-6578-11f1-80aa-79130867beb8",
       "city": "Екатеринбург",
       "title": "Продавец-кассир",
@@ -2812,23 +2774,6 @@
       "noexp": true,
       "students": true,
       "url": "https://trudvsem.ru/vacancy/card/1027700404797/675fa404-585d-11f1-a642-c92d05b1328c"
-    },
-    {
-      "id": "dde2b344-69a8-11f1-8b6d-23cb4f0faeea",
-      "city": "Екатеринбург",
-      "title": "Продавец-кассир",
-      "emp": "Пятёрочка",
-      "salary": "50 200 — 67 800 руб./мес.",
-      "loc": "Свердловская область, г. Екатеринбург",
-      "tags": [
-        "Студентам"
-      ],
-      "part": false,
-      "perm": true,
-      "remote": false,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1027700404797/dde2b344-69a8-11f1-8b6d-23cb4f0faeea"
     },
     {
       "id": "9dcbe234-4e79-11f1-b2ff-87865c6826f2",
@@ -2933,23 +2878,6 @@
       "url": "https://trudvsem.ru/vacancy/card/1027700404797/f35eb9d4-4a95-11f1-bcab-795d60a198e8"
     },
     {
-      "id": "6ee31334-7543-11f1-8395-15cee1476fb2",
-      "city": "Екатеринбург",
-      "title": "Продавец-кассир",
-      "emp": "Пятёрочка",
-      "salary": "50 200 — 67 800 руб./мес.",
-      "loc": "Свердловская область, г. Екатеринбург",
-      "tags": [
-        "Студентам"
-      ],
-      "part": true,
-      "perm": false,
-      "remote": false,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1027700404797/6ee31334-7543-11f1-8395-15cee1476fb2"
-    },
-    {
       "id": "8c949bb3-7557-11f1-8339-b9f89d94176d",
       "city": "Екатеринбург",
       "title": "Продавец-кассир",
@@ -3033,6 +2961,70 @@
       "noexp": true,
       "students": true,
       "url": "https://trudvsem.ru/vacancy/card/1027700404797/8762ece4-4e7a-11f1-8241-bd8d2ff33401"
+    },
+    {
+      "id": "ced33aa4-743e-11f1-a466-b71d147aea53",
+      "city": "Екатеринбург",
+      "title": "Продавец-кассир",
+      "emp": "Пятёрочка",
+      "salary": "50 200 — 67 800 руб./мес.",
+      "loc": "Свердловская область, г. Екатеринбург",
+      "tags": [
+        "Студентам"
+      ],
+      "part": true,
+      "perm": false,
+      "remote": false,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/1027700404797/ced33aa4-743e-11f1-a466-b71d147aea53"
+    },
+    {
+      "id": "4e3cfd48-553a-11f1-ae4c-b7d71698c4cb",
+      "city": "Екатеринбург",
+      "title": "Оператор конвейерной линии оборудования",
+      "emp": "ООО \"ЭКО УРАЛ\"",
+      "salary": "35 000 — 37 000 руб./мес.",
+      "loc": "Свердловская область, г. Екатеринбург",
+      "tags": [
+        "Студентам"
+      ],
+      "part": false,
+      "perm": true,
+      "remote": false,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/1269600013858/4e3cfd48-553a-11f1-ae4c-b7d71698c4cb"
+    },
+    {
+      "id": "febcfa95-2b71-11ed-85de-35178352af9b",
+      "city": "Екатеринбург",
+      "title": "Оператор станков с ЧПУ",
+      "emp": "АО \"УРАЛТРАНСМАШ\"",
+      "salary": "120 000 — 150 000 руб./мес.",
+      "loc": "Свердловская область, г. Екатеринбург",
+      "tags": [],
+      "part": true,
+      "perm": false,
+      "remote": false,
+      "noexp": false,
+      "students": false,
+      "url": "https://trudvsem.ru/vacancy/card/1096659005200/febcfa95-2b71-11ed-85de-35178352af9b"
+    },
+    {
+      "id": "c00f5990-c079-11ec-917a-813aa7e4e138",
+      "city": "Екатеринбург",
+      "title": "Оператор склада",
+      "emp": "ООО \"Эй Би Лоджистик\"",
+      "salary": "60 000 — 63 000 руб./мес.",
+      "loc": "Свердловская область, г. Екатеринбург",
+      "tags": [],
+      "part": true,
+      "perm": false,
+      "remote": false,
+      "noexp": false,
+      "students": false,
+      "url": "https://trudvsem.ru/vacancy/card/1096673001193/c00f5990-c079-11ec-917a-813aa7e4e138"
     }
   ]
 }
