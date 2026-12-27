@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T23:56:05.535Z",
+  "updatedAt": "2026-12-27T05:57:32.384Z",
   "source": "trudvsem.ru",
   "vacancies": [
     {
@@ -246,23 +246,6 @@
       "url": "https://trudvsem.ru/vacancy/card/1157746517653/62a165b8-d11c-11f1-bf21-47dd84891f4f"
     },
     {
-      "id": "7120e788-494c-11f1-b4d8-b7a0ba5a93f0",
-      "city": "Москва",
-      "title": "Санитарка/ Санитар оперблока",
-      "emp": "АО \"К+31\"",
-      "salary": "88 000 руб./мес.",
-      "loc": "Удаленно",
-      "tags": [
-        "Студентам"
-      ],
-      "part": false,
-      "perm": true,
-      "remote": true,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1117746085490/7120e788-494c-11f1-b4d8-b7a0ba5a93f0"
-    },
-    {
       "id": "1d8fedf8-494c-11f1-b4d8-b7a0ba5a93f0",
       "city": "Москва",
       "title": "Санитарка/ Санитар оперблока",
@@ -278,6 +261,23 @@
       "noexp": true,
       "students": true,
       "url": "https://trudvsem.ru/vacancy/card/1117746085490/1d8fedf8-494c-11f1-b4d8-b7a0ba5a93f0"
+    },
+    {
+      "id": "7120e788-494c-11f1-b4d8-b7a0ba5a93f0",
+      "city": "Москва",
+      "title": "Санитарка/ Санитар оперблока",
+      "emp": "АО \"К+31\"",
+      "salary": "88 000 руб./мес.",
+      "loc": "Удаленно",
+      "tags": [
+        "Студентам"
+      ],
+      "part": false,
+      "perm": true,
+      "remote": true,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/1117746085490/7120e788-494c-11f1-b4d8-b7a0ba5a93f0"
     },
     {
       "id": "4dba37fa-e993-11f1-a8d1-0357da74a1ae",
@@ -382,21 +382,6 @@
       "url": "https://trudvsem.ru/vacancy/card/1037737001059/5ef113d0-bb0a-11f0-93eb-c3084e6d8ff5"
     },
     {
-      "id": "dd6dfa60-f797-11f0-9221-eddc3a6dfff1",
-      "city": "Москва",
-      "title": "Инженер-сметчик (строительство)",
-      "emp": "Экоофис",
-      "salary": "90 000 руб./мес.",
-      "loc": "г. Москва, Трофимова улица",
-      "tags": [],
-      "part": false,
-      "perm": true,
-      "remote": false,
-      "noexp": false,
-      "students": false,
-      "url": "https://trudvsem.ru/vacancy/card/1027700404797/dd6dfa60-f797-11f0-9221-eddc3a6dfff1"
-    },
-    {
       "id": "4180b938-27ab-11ee-b928-9586bb63c653",
       "city": "Москва",
       "title": "уборщик служебных помещений",
@@ -412,6 +397,21 @@
       "noexp": true,
       "students": true,
       "url": "https://trudvsem.ru/vacancy/card/1037737001059/4180b938-27ab-11ee-b928-9586bb63c653"
+    },
+    {
+      "id": "dd6dfa60-f797-11f0-9221-eddc3a6dfff1",
+      "city": "Москва",
+      "title": "Инженер-сметчик (строительство)",
+      "emp": "Экоофис",
+      "salary": "90 000 руб./мес.",
+      "loc": "г. Москва, Трофимова улица",
+      "tags": [],
+      "part": false,
+      "perm": true,
+      "remote": false,
+      "noexp": false,
+      "students": false,
+      "url": "https://trudvsem.ru/vacancy/card/1027700404797/dd6dfa60-f797-11f0-9221-eddc3a6dfff1"
     },
     {
       "id": "914a77d0-4c1b-11f0-bdd6-cb26dff57dd7",
