@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T16:45:47.024Z",
+  "updatedAt": "2026-12-30T22:22:42.335Z",
   "source": "trudvsem.ru",
   "vacancies": [
     {
@@ -229,6 +229,23 @@
       "url": "https://trudvsem.ru/vacancy/card/1027700404797/ac409870-7e85-11f0-bf79-d36f4c8f3065"
     },
     {
+      "id": "62a165b8-d11c-11f1-bf21-47dd84891f4f",
+      "city": "Москва",
+      "title": "Дворник",
+      "emp": "ГБУ \"ЖИЛИЩНИК МОЛЖАНИНОВСКОГО РАЙОНА\"",
+      "salary": "100 000 руб./мес.",
+      "loc": "Удаленно",
+      "tags": [
+        "Студентам"
+      ],
+      "part": false,
+      "perm": true,
+      "remote": true,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/1157746517653/62a165b8-d11c-11f1-bf21-47dd84891f4f"
+    },
+    {
       "id": "7120e788-494c-11f1-b4d8-b7a0ba5a93f0",
       "city": "Москва",
       "title": "Санитарка/ Санитар оперблока",
@@ -263,38 +280,6 @@
       "url": "https://trudvsem.ru/vacancy/card/1117746085490/1d8fedf8-494c-11f1-b4d8-b7a0ba5a93f0"
     },
     {
-      "id": "62a165b8-d11c-11f1-bf21-47dd84891f4f",
-      "city": "Москва",
-      "title": "Дворник",
-      "emp": "ГБУ \"ЖИЛИЩНИК МОЛЖАНИНОВСКОГО РАЙОНА\"",
-      "salary": "100 000 руб./мес.",
-      "loc": "Удаленно",
-      "tags": [
-        "Студентам"
-      ],
-      "part": false,
-      "perm": true,
-      "remote": true,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1157746517653/62a165b8-d11c-11f1-bf21-47dd84891f4f"
-    },
-    {
-      "id": "dd6dfa60-f797-11f0-9221-eddc3a6dfff1",
-      "city": "Москва",
-      "title": "Инженер-сметчик (строительство)",
-      "emp": "Экоофис",
-      "salary": "90 000 руб./мес.",
-      "loc": "г. Москва, Трофимова улица",
-      "tags": [],
-      "part": false,
-      "perm": true,
-      "remote": false,
-      "noexp": false,
-      "students": false,
-      "url": "https://trudvsem.ru/vacancy/card/1027700404797/dd6dfa60-f797-11f0-9221-eddc3a6dfff1"
-    },
-    {
       "id": "4dba37fa-e993-11f1-a8d1-0357da74a1ae",
       "city": "Москва",
       "title": "Санитар(санитарка)",
@@ -310,6 +295,21 @@
       "noexp": true,
       "students": true,
       "url": "https://trudvsem.ru/vacancy/card/325620000019525/4dba37fa-e993-11f1-a8d1-0357da74a1ae"
+    },
+    {
+      "id": "dd6dfa60-f797-11f0-9221-eddc3a6dfff1",
+      "city": "Москва",
+      "title": "Инженер-сметчик (строительство)",
+      "emp": "Экоофис",
+      "salary": "90 000 руб./мес.",
+      "loc": "г. Москва, Трофимова улица",
+      "tags": [],
+      "part": false,
+      "perm": true,
+      "remote": false,
+      "noexp": false,
+      "students": false,
+      "url": "https://trudvsem.ru/vacancy/card/1027700404797/dd6dfa60-f797-11f0-9221-eddc3a6dfff1"
     },
     {
       "id": "854dc3c0-d1e8-11f1-b080-61572249df07",
@@ -363,11 +363,11 @@
       "url": "https://trudvsem.ru/vacancy/card/1247700685616/481396d8-f243-11f1-b85c-01c9081a8830"
     },
     {
-      "id": "5ef113d0-bb0a-11f0-93eb-c3084e6d8ff5",
+      "id": "c2c2d1c0-f473-11f1-8790-13ebd1b81b4b",
       "city": "Москва",
       "title": "Уборщик производственных и служебных помещений",
-      "emp": "ГБУ ДО МКСШОР \"ЮГ\"",
-      "salary": "55 668 — 61 300 руб./мес.",
+      "emp": "ГБУ ДО МКСШОР \"ЗАПАД\"",
+      "salary": "70 000 — 80 000 руб./мес.",
       "loc": "Удаленно",
       "tags": [
         "Студентам"
@@ -377,7 +377,7 @@
       "remote": true,
       "noexp": true,
       "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1037737001059/5ef113d0-bb0a-11f0-93eb-c3084e6d8ff5"
+      "url": "https://trudvsem.ru/vacancy/card/1037739323533/c2c2d1c0-f473-11f1-8790-13ebd1b81b4b"
     },
     {
       "id": "12ee9598-1135-11f0-9fc9-e7d0d2cf29b1",
@@ -397,11 +397,11 @@
       "url": "https://trudvsem.ru/vacancy/card/1027739050866/12ee9598-1135-11f0-9fc9-e7d0d2cf29b1"
     },
     {
-      "id": "c2c2d1c0-f473-11f1-8790-13ebd1b81b4b",
+      "id": "5ef113d0-bb0a-11f0-93eb-c3084e6d8ff5",
       "city": "Москва",
       "title": "Уборщик производственных и служебных помещений",
-      "emp": "ГБУ ДО МКСШОР \"ЗАПАД\"",
-      "salary": "70 000 — 80 000 руб./мес.",
+      "emp": "ГБУ ДО МКСШОР \"ЮГ\"",
+      "salary": "55 668 — 61 300 руб./мес.",
       "loc": "Удаленно",
       "tags": [
         "Студентам"
@@ -411,7 +411,7 @@
       "remote": true,
       "noexp": true,
       "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1037739323533/c2c2d1c0-f473-11f1-8790-13ebd1b81b4b"
+      "url": "https://trudvsem.ru/vacancy/card/1037737001059/5ef113d0-bb0a-11f0-93eb-c3084e6d8ff5"
     },
     {
       "id": "4180b938-27ab-11ee-b928-9586bb63c653",
@@ -1088,23 +1088,6 @@
       "url": "https://trudvsem.ru/vacancy/card/1027809259730/65d0b928-9251-11f1-9d62-2f50b9e6b1e0"
     },
     {
-      "id": "5b12d000-0d8f-11f1-ae78-117abf1c97c6",
-      "city": "Санкт-Петербург",
-      "title": "Пескоструйщик (ТЧ2-33)",
-      "emp": "ГУП \"ПЕТЕРБУРГСКИЙ МЕТРОПОЛИТЕН\"",
-      "salary": "55 175 руб./мес.",
-      "loc": "Удаленно",
-      "tags": [
-        "Студентам"
-      ],
-      "part": false,
-      "perm": true,
-      "remote": true,
-      "noexp": true,
-      "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1027810223407/5b12d000-0d8f-11f1-ae78-117abf1c97c6"
-    },
-    {
       "id": "7fcb89e0-e35b-11f0-9979-c1b4d62e7e9b",
       "city": "Санкт-Петербург",
       "title": "Уборщик территорий",
@@ -1122,21 +1105,21 @@
       "url": "https://trudvsem.ru/vacancy/card/1027808758185/7fcb89e0-e35b-11f0-9979-c1b4d62e7e9b"
     },
     {
-      "id": "7db5c944-6584-11f1-98c0-a9a9a5f8a21c",
+      "id": "5b12d000-0d8f-11f1-ae78-117abf1c97c6",
       "city": "Санкт-Петербург",
-      "title": "Врач-стоматолог детский",
-      "emp": "СПБ ГБУЗ \"ДЕТСКАЯ СТОМАТОЛОГИЧЕСКАЯ ПОЛИКЛИНИКА № 3\"",
-      "salary": "120 000 — 200 000 руб./мес.",
+      "title": "Пескоструйщик (ТЧ2-33)",
+      "emp": "ГУП \"ПЕТЕРБУРГСКИЙ МЕТРОПОЛИТЕН\"",
+      "salary": "55 175 руб./мес.",
       "loc": "Удаленно",
       "tags": [
         "Студентам"
       ],
-      "part": true,
-      "perm": false,
+      "part": false,
+      "perm": true,
       "remote": true,
       "noexp": true,
       "students": true,
-      "url": "https://trudvsem.ru/vacancy/card/1027802492343/7db5c944-6584-11f1-98c0-a9a9a5f8a21c"
+      "url": "https://trudvsem.ru/vacancy/card/1027810223407/5b12d000-0d8f-11f1-ae78-117abf1c97c6"
     },
     {
       "id": "c7833b88-e255-11f1-b117-a7f1a948b52e",
@@ -1154,6 +1137,23 @@
       "noexp": true,
       "students": true,
       "url": "https://trudvsem.ru/vacancy/card/1027802738347/c7833b88-e255-11f1-b117-a7f1a948b52e"
+    },
+    {
+      "id": "7db5c944-6584-11f1-98c0-a9a9a5f8a21c",
+      "city": "Санкт-Петербург",
+      "title": "Врач-стоматолог детский",
+      "emp": "СПБ ГБУЗ \"ДЕТСКАЯ СТОМАТОЛОГИЧЕСКАЯ ПОЛИКЛИНИКА № 3\"",
+      "salary": "120 000 — 200 000 руб./мес.",
+      "loc": "Удаленно",
+      "tags": [
+        "Студентам"
+      ],
+      "part": true,
+      "perm": false,
+      "remote": true,
+      "noexp": true,
+      "students": true,
+      "url": "https://trudvsem.ru/vacancy/card/1027802492343/7db5c944-6584-11f1-98c0-a9a9a5f8a21c"
     },
     {
       "id": "545a8aa0-ed81-11f1-a8d1-0357da74a1ae",
